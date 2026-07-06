@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>遊戲模板 — 深空設計系統示範</title>
+<meta name="description" content="可重用的 3D 遊戲起手模板:引擎骨架 + 高級深空 UI 設計系統(示範頁)。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='15' y='15' width='70' height='70' rx='16' fill='none' stroke='%237cc7ff' stroke-width='6'/><circle cx='50' cy='50' r='14' fill='%23d9b880'/></svg>">
+<link rel="stylesheet" href="css/base.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three.module.js",
+    "three/addons/": "./vendor/addons/"
+  }
+}
+</script>
+</head>
+<body>
+
+<div id="app"></div>
+<div id="labels"></div>
+
+<header id="topbar">
+  <div id="brand">
+    <h1>遊戲模板</h1>
+    <div id="breadcrumb"></div>
+  </div>
+  <nav id="nav">
+    <button id="navOverview" class="navBtn">總覽</button>
+  </nav>
+</header>
+
+<aside id="infoPanel">
+  <button id="infoClose" title="關閉">✕</button>
+  <div id="infoBody"></div>
+</aside>
+
+<div id="timeBar">
+  <button id="btnPlay" class="round">⏸</button>
+  <input id="speedRange" type="range" min="0" max="120" step="10" value="30">
+  <span id="speedText" class="value">30 天/秒</span>
+  <span id="dayText" class="aside"></span>
+</div>
+
+<div id="bottomLeft">
+  <div id="hint">拖曳旋轉 · 滾輪縮放 · 點擊天體或標籤聚焦 · 雙擊返回總覽 · 空白鍵暫停</div>
+</div>
+
+<div id="helpOverlay">
+  <div class="helpCard">
+    <h2>遊戲模板</h2>
+    <p class="helpSub">「太空世界」抽出的引擎骨架 + 深空設計系統示範</p>
+    <ul>
+      <li>這是 <b>starter kit 的示範頁</b>:三顆行星展示聚焦/跟隨/標籤/資訊面板</li>
+      <li>開新遊戲:<b>複製整個資料夾</b>,改寫 <b>js/game.js</b> 即可</li>
+      <li>設計規範見 <b>docs/DESIGN-CHARTER.md</b>,交付前跑 <b>docs/REVIEW-CHECKLIST.md</b></li>
+    </ul>
+    <button id="helpClose" class="cta">進入示範</button>
+  </div>
+</div>
+
+<div id="loading">
+  <div class="loadInner">
+    <h1>遊戲模板</h1>
+    <p class="loadSub">STARTER KIT · 深空設計系統</p>
+    <div class="loadTrack"><div id="loadBar"></div></div>
+    <p id="loadText">初始化...</p>
+  </div>
+</div>
+
+<div id="fade"></div>
+
+<script type="module" src="js/game.js"></script>
+</body>
+</html>

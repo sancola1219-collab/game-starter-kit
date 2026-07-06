@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "starter-kit",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["tools/serve.mjs", "8124"],
+      "port": 8124
+    }
+  ]
+}
